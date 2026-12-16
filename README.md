@@ -238,8 +238,7 @@ total_slaes by market, total_slaes and profit_magirn by market_type, total_profi
 │   ├── page3_trends.png
 │   ├── page4_profit_drivers.png
 │   └── page5_markets_and_plan.png
-└── docs/
-    └── Baraka.pdf
+|
 ```
 
 
