@@ -127,7 +127,6 @@ In **Variance to Target % by month**, bars use a **Rules** format on the measure
 
 ## Report pages
  
-> Add your screenshots to `/screenshots` and update the file names below.
  
 ### Page 1: Dashboard (one-page summary)
 Title: *Baraka Financial Performance 2023-2025*. KPI cards (total_slaes, total_profit, total_units, profit_magirn), slicers for Market, Year and Segment, and six charts:
@@ -138,7 +137,7 @@ Title: *Baraka Financial Performance 2023-2025*. KPI cards (total_slaes, total_p
 - Profit Margin by Market Type
 - Total Sales and Sales Last Year by Market
  
-![Page 1](screenshots/page1_dashboard.png)
+![Page 1]([screenshots/page1_dashboard.png](https://github.com/young-odhiambo/Baraka-Financial-Performance-Dashboard/blob/4259117eb98879668ce0dd3ebc0b20c4d1e0c443/screenshots/Screenshot%202026-12-16%20145134.png))
  
 ### Page 2: KPI cards
 total_slaes, total_profit, total_units, total_cogs, profit_magirn, Variance to Target and Variance to Target %.
