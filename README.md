@@ -142,7 +142,7 @@ Title: *Baraka Financial Performance 2023-2025*. KPI cards (total_slaes, total_p
 ### Page 2: KPI cards
 total_slaes, total_profit, total_units, total_cogs, profit_magirn, Variance to Target and Variance to Target %.
  
-![Page 2](screenshots/page2_kpi_cards.png)
+![Page 2]([screenshots/page2_kpi_cards.png](https://github.com/young-odhiambo/Baraka-Financial-Performance-Dashboard/blob/426a86b1e5029fdc264ffd5138d9cdcb84e2f746/screenshots/Screenshot%202026-12-16%20145156.png))
  
 ### Page 3: Trends and slicers
 total_profit by year-month, and total_slaes, sales_last_year and total_profit by month, with slicers for year, segment and market.
