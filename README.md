@@ -147,7 +147,7 @@ total_slaes, total_profit, total_units, total_cogs, profit_magirn, Variance to T
 ### Page 3: Trends and slicers
 total_profit by year-month, and total_slaes, sales_last_year and total_profit by month, with slicers for year, segment and market.
  
-![Page 3](screenshots/page3_trends.png)
+![Page 3]([screenshots/page3_trends.png](https://github.com/young-odhiambo/Baraka-Financial-Performance-Dashboard/blob/26462837c7029079e13d2f09b05ae8f90b0943ac/screenshots/Screenshot%202026-12-16%20145216.png))
  
 ### Page 4: Profit drivers
 total_profit by segment, profit_magirn by segment, by product and by discount_band (column chart and treemap), and Sales Share % by segment and discount_band.
