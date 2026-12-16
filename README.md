@@ -137,27 +137,27 @@ Title: *Baraka Financial Performance 2023-2025*. KPI cards (total_slaes, total_p
 - Profit Margin by Market Type
 - Total Sales and Sales Last Year by Market
  
-![Page 1]([screenshots/page1_dashboard.png](https://github.com/young-odhiambo/Baraka-Financial-Performance-Dashboard/blob/4259117eb98879668ce0dd3ebc0b20c4d1e0c443/screenshots/Screenshot%202026-12-16%20145134.png))
+![Alt image]([screenshots/page1_dashboard.png](https://github.com/young-odhiambo/Baraka-Financial-Performance-Dashboard/blob/4259117eb98879668ce0dd3ebc0b20c4d1e0c443/screenshots/Screenshot%202026-12-16%20145134.png))
  
 ### Page 2: KPI cards
 total_slaes, total_profit, total_units, total_cogs, profit_magirn, Variance to Target and Variance to Target %.
  
-![Page 2]([screenshots/page2_kpi_cards.png](https://github.com/young-odhiambo/Baraka-Financial-Performance-Dashboard/blob/426a86b1e5029fdc264ffd5138d9cdcb84e2f746/screenshots/Screenshot%202026-12-16%20145156.png))
+![Alt image]([screenshots/page2_kpi_cards.png](https://github.com/young-odhiambo/Baraka-Financial-Performance-Dashboard/blob/426a86b1e5029fdc264ffd5138d9cdcb84e2f746/screenshots/Screenshot%202026-12-16%20145156.png))
  
 ### Page 3: Trends and slicers
 total_profit by year-month, and total_slaes, sales_last_year and total_profit by month, with slicers for year, segment and market.
  
-![Page 3]([screenshots/page3_trends.png](https://github.com/young-odhiambo/Baraka-Financial-Performance-Dashboard/blob/26462837c7029079e13d2f09b05ae8f90b0943ac/screenshots/Screenshot%202026-12-16%20145216.png))
+![Alt image]([screenshots/page3_trends.png](https://github.com/young-odhiambo/Baraka-Financial-Performance-Dashboard/blob/26462837c7029079e13d2f09b05ae8f90b0943ac/screenshots/Screenshot%202026-12-16%20145216.png))
  
 ### Page 4: Profit drivers
 total_profit by segment, profit_magirn by segment, by product and by discount_band (column chart and treemap), and Sales Share % by segment and discount_band.
  
-![Page 4]([screenshots/page4_profit_drivers.png](https://github.com/young-odhiambo/Baraka-Financial-Performance-Dashboard/blob/ccdf3e8789cb3aaa358ba7b259168566e067ea0f/screenshots/Screenshot%202026-12-16%20145239.png))
+![Alt image]([screenshots/page4_profit_drivers.png](https://github.com/young-odhiambo/Baraka-Financial-Performance-Dashboard/blob/ccdf3e8789cb3aaa358ba7b259168566e067ea0f/screenshots/Screenshot%202026-12-16%20145239.png))
  
 ### Page 5: Markets and plan
 total_slaes by market, total_slaes and profit_magirn by market_type, total_profit by segment, and Variance to Target % by month.
  
-![Page 5](screenshots/page5_markets_and_plan.png)
+![Alt image]([screenshots/page5_markets_and_plan.png](https://github.com/young-odhiambo/Baraka-Financial-Performance-Dashboard/blob/c8f2be08f42407938b2c62695cf838d4bb91b468/screenshots/Screenshot%202026-12-16%20145302.png))
  
 ## Answers to the project questions
 
